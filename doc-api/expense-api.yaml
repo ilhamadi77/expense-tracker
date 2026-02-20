@@ -1,0 +1,233 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Expense-tracker
+meta:
+  id: wrk_02f38abc1c874d77a631893c4a4ec616
+  created: 1771571570803
+  modified: 1771571570803
+  description: ""
+collection:
+  - name: Category
+    meta:
+      id: fld_a18d7884f846407a9874ede66ea5c40e
+      created: 1771571595788
+      modified: 1771577978912
+      sortKey: -1771571595788
+      description: ""
+    children:
+      - url: http://localhost:8080/api/categories?name=Transport
+        name: create Category
+        meta:
+          id: req_cae38952304445e9a45c547a2f536aff
+          created: 1771571601593
+          modified: 1771571712879
+          isPrivate: false
+          description: ""
+          sortKey: -1771571601593
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/categories
+        name: find all Category
+        meta:
+          id: req_592a732619ca4eb7812a3d3dc5a4ab9f
+          created: 1771572303065
+          modified: 1771572319879
+          isPrivate: false
+          description: ""
+          sortKey: -1770869541532
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Expense
+    meta:
+      id: fld_3139e82b8ae746cc89f0c1c1b052779c
+      created: 1771571749180
+      modified: 1771577969435
+      sortKey: -1771571749180
+      description: ""
+    children:
+      - url: http://localhost:8080/api/expenses
+        name: create Expense
+        meta:
+          id: req_18374a3bed1b4724a8db23aba7ac02ab
+          created: 1771571762162
+          modified: 1771576448591
+          isPrivate: false
+          description: ""
+          sortKey: -1771571762162
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "description": "pergi ke bioskop",
+              "amount": 15000,
+              "date": "2026-02-20",
+              "categoryId": 4
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/expenses/summary/category
+        name: summer category
+        meta:
+          id: req_50ec0f3fae9f4499891ae0f33f235952
+          created: 1771572003450
+          modified: 1771572087201
+          isPrivate: false
+          description: ""
+          sortKey: -1771571837482
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/expenses/largest
+        name: Largest
+        meta:
+          id: req_91df7eff4fbd46669ea4acff6e4efec3
+          created: 1771572044553
+          modified: 1771572266608
+          isPrivate: false
+          description: ""
+          sortKey: -1771571799822
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/expenses/top-category
+        name: Top Category
+        meta:
+          id: req_ca5175a1ce1743bf96c280b14b1f0a0e
+          created: 1771572108209
+          modified: 1771572116604
+          isPrivate: false
+          description: ""
+          sortKey: -1771571780992
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/expenses/monthly-summary
+        name: Monthly Summary
+        meta:
+          id: req_89694882746c44c7a344bfa729678519
+          created: 1771572140018
+          modified: 1771572146233
+          isPrivate: false
+          description: ""
+          sortKey: -1771571771577
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/expenses
+        name: find all Expense
+        meta:
+          id: req_794a838944a04124aa7d4a0c04b2aaf7
+          created: 1771575390632
+          modified: 1771575809209
+          isPrivate: false
+          description: ""
+          sortKey: -1771571681877.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_75e94cad298125ca9404f5f80cbd5de1f3cf75f7
+    created: 1771571570814
+    modified: 1771571570814
+environments:
+  name: Base Environment
+  meta:
+    id: env_75e94cad298125ca9404f5f80cbd5de1f3cf75f7
+    created: 1771571570811
+    modified: 1771571570811
+    isPrivate: false
